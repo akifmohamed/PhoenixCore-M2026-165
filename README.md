@@ -10,13 +10,13 @@
 
 | Deliverable / Proof | Direct Link / File | Description | 
 | ----- | ----- | ----- | 
-| **Detailed Project Report (PDF)** | [docs/M2026-165_PhoenixCore_DPR.pdf](https://www.google.com/search?q=docs%2FM2026-165_PhoenixCore_DPR.pdf) | Final 8-page A4 lossless IEEE two-column DPR (clickable links, Figs. 1–6, Tables I–IV, & Checklist) | 
-| **Detailed Project Report (DOCX)** | [docs/M2026-165_PhoenixCore_DPR.docx](https://www.google.com/search?q=docs%2FM2026-165_PhoenixCore_DPR.docx) | Editable Word source matching the final A4 PDF | 
-| **Final Presentation Deck (PDF)** | [docs/M2026-165_PhoenixCore_Final_Presentation.pdf](https://www.google.com/search?q=docs%2FM2026-165_PhoenixCore_Final_Presentation.pdf) | 10-slide Round-02 Presentation (Problem, Architecture, Results, Basys3 FPGA, & Impact) | 
-| **Final Presentation Deck (PPTX)** | [docs/M2026-165_PhoenixCore_Final_Presentation.pptx](https://www.google.com/search?q=docs%2FM2026-165_PhoenixCore_Final_Presentation.pptx) | Editable PowerPoint source of the Round-02 deck | 
-| **SCL `0.8 µm` (`OS0176`) Silicon Gallery** | [docs/proofs/scl08_os0176/](https://www.google.com/search?q=docs/proofs/scl08_os0176/) | Full `4 × 4 mm` 40-pin DIP CoB chip KLayout proofs (`100%` Chip-Level LVS Pass, `0.00 ns` STA @ `5 MHz`) | 
+| **Detailed Project Report (PDF)** | [docs/M2026-165_PhoenixCore_DPR.pdf](docs/M2026-165_PhoenixCore_DPR.pdf) | Final 8-page A4 lossless IEEE two-column DPR (clickable links, Figs. 1–6, Tables I–IV, & Checklist) | 
+| **Detailed Project Report (DOCX)** | [docs/M2026-165_PhoenixCore_DPR.docx](docs/M2026-165_PhoenixCore_DPR.docx) | Editable Word source matching the final A4 PDF | 
+| **Final Presentation Deck (PDF)** | [docs/M2026-165_PhoenixCore_Final_Presentation.pdf](docs/M2026-165_PhoenixCore_Final_Presentation.pdf) | 10-slide Round-02 Presentation (Problem, Architecture, Results, Basys3 FPGA, & Impact) | 
+| **Final Presentation Deck (PPTX)** | [docs/M2026-165_PhoenixCore_Final_Presentation.pptx](docs/M2026-165_PhoenixCore_Final_Presentation.pptx) | Editable PowerPoint source of the Round-02 deck | 
+| **SCL `0.8 µm` (`OS0176`) Silicon Gallery** | [docs/proofs/scl08_os0176/](docs/proofs/scl08_os0176/) | Full `4 × 4 mm` 40-pin DIP CoB chip KLayout proofs (`100%` Chip-Level LVS Pass, `0.00 ns` STA @ `5 MHz`) | 
 | **Narrated Live Demo Video** | <https://youtu.be/zddmPC3iUGQ> | 1.75-minute narrated walkthrough: Architecture, 4/4 GTKWave RTL, Sky130A GDSII, & Live Basys3 QSPI FPGA Demo | 
-| **Hardware Documentation & Proofs** | [docs/proofs/](https://www.google.com/search?q=docs%2Fproofs%2F) · [FPGA_PROTOTYPE_BRINGUP_GUIDE.md](https://www.google.com/search?q=FPGA_PROTOTYPE_BRINGUP_GUIDE.md) · [phoenixcore_bom.csv](https://www.google.com/search?q=phoenixcore_bom.csv) | Live Basys3 board photos, PMOD schematic, pinout/Vivado guide, and full BOM (`BQ25570` + `MB85RS256TY`) | 
+| **Hardware Documentation & Proofs** | [docs/proofs/](docs/proofs/) · [FPGA_PROTOTYPE_BRINGUP_GUIDE.md](FPGA_PROTOTYPE_BRINGUP_GUIDE.md) · [phoenixcore_bom.csv](phoenixcore_bom.csv) | Live Basys3 board photos, PMOD schematic, pinout/Vivado guide, and full BOM (`BQ25570` + `MB85RS256TY`) | 
 
 ## 1. Overview & Four Hardware Bottlenecks Addressed
 
@@ -145,7 +145,7 @@ Permanently flashed to the Basys3 **Spansion `S25FL128S` Quad-SPI Flash** (`JP1 
 
 * **Shuttle Timeline:** Initial submission **Dec 5, 2026** · eChipHub verification report **Dec 10, 2026** · Final fab-ready GDS **Dec 13, 2026** · Packaged silicon delivery **Mar 15, 2027**
 
-* **Visual Proofs:** [docs/proofs/scl08_os0176/](https://www.google.com/search?q=docs/proofs/scl08_os0176/)
+* **Visual Proofs:** [docs/proofs/scl08_os0176/](docs/proofs/scl08_os0176/)
 
 ### C. OpenLane 2 SkyWater 130 nm (`Sky130A`) GDSII Snapshot (`RUN_2026-11-10_11-22-23`)
 
@@ -159,29 +159,29 @@ Permanently flashed to the Basys3 **Spansion `S25FL128S` Quad-SPI Flash** (`JP1 
 
 3. **Basys3 Oscillator vs. XDC Constraint:** Digilent Basys3 pin `W5` is a `100 MHz` physical oscillator, while `fpga/basys3_phoenixcore.xdc` constrains `clk_50mhz` at `20.0 ns` (`50 MHz`, yielding `WNS = +8.625 ns`, i.e., `~11.375 ns` critical path). Closing `100 MHz` timing or inserting an MMCM `÷2` divider is tracked for Round-04.
 
-4. **Physical PCB Scope & IP License:** Round-02/03 validated the SoC via Basys3 QSPI BRAM loopback, PMOD schematic, and BOM (`phoenixcore_bom.csv`), with physical `TI BQ25570 + MB85RS256TY` PCB assembly scheduled for **Round-04**. Repository files are covered by an **All-Rights-Reserved Evaluation-Only License** ([LICENSE](https://www.google.com/search?q=LICENSE)) while provisional patent filing is underway.
+4. **Physical PCB Scope & IP License:** Round-02/03 validated the SoC via Basys3 QSPI BRAM loopback, PMOD schematic, and BOM (`phoenixcore_bom.csv`), with physical `TI BQ25570 + MB85RS256TY` PCB assembly scheduled for **Round-04**. Repository files are covered by an **All-Rights-Reserved Evaluation-Only License** ([LICENSE](LICENSE)) while provisional patent filing is underway.
 
 ## 7. Live Execution, FPGA, & Silicon Signoff Proofs (`docs/proofs/`)
 
-* **Live Digilent Basys3 QSPI FPGA Proof (Tests 1–4):** [docs/proofs/fig6_basys3_hardware_proof.png](https://www.google.com/search?q=docs%2Fproofs%2Ffig6_basys3_hardware_proof.png)
+* **Live Digilent Basys3 QSPI FPGA Proof (Tests 1–4):** [docs/proofs/fig6_basys3_hardware_proof.png](docs/proofs/fig6_basys3_hardware_proof.png)
 
-* **Basys3 PMOD Harvester/FRAM Interconnect Schematic:** [docs/proofs/fig6_fpga_pmod_schematic.png](https://www.google.com/search?q=docs%2Fproofs%2Ffig6_fpga_pmod_schematic.png)
+* **Basys3 PMOD Harvester/FRAM Interconnect Schematic:** [docs/proofs/fig6_fpga_pmod_schematic.png](docs/proofs/fig6_fpga_pmod_schematic.png)
 
-* **SCL `0.8 µm` (`OS0176`) Full `4 × 4 mm` Chip & Padframe:** [docs/proofs/scl08_os0176/01_scl08_os0176_full_chip_4x4mm.png](https://www.google.com/search?q=docs%2Fproofs%2Fscl08_os0176%2F01_scl08_os0176_full_chip_4x4mm.png) *(+ [full gallery](https://www.google.com/search?q=docs/proofs/scl08_os0176/))*
+* **SCL `0.8 µm` (`OS0176`) Full `4 × 4 mm` Chip & Padframe:** [docs/proofs/scl08_os0176/01_scl08_os0176_full_chip_4x4mm.png](docs/proofs/scl08_os0176/01_scl08_os0176_full_chip_4x4mm.png) *(+ [full gallery](docs/proofs/scl08_os0176/))*
 
-* **Icarus Verilog `4 / 4` Tests Passed:** [docs/proofs/01_iverilog_4_of_4_tests_passed.jpg](https://www.google.com/search?q=docs%2Fproofs%2F01_iverilog_4_of_4_tests_passed.jpg)
+* **Icarus Verilog `4 / 4` Tests Passed:** [docs/proofs/01_iverilog_4_of_4_tests_passed.jpg](docs/proofs/01_iverilog_4_of_4_tests_passed.jpg)
 
-* **GTKWave Waveform (`0–21.83 µs`, `0x021 = 33` Blocks):** [docs/proofs/02_gtkwave_waveform_proof.png](https://www.google.com/search?q=docs%2Fproofs%2F02_gtkwave_waveform_proof.png)
+* **GTKWave Waveform (`0–21.83 µs`, `0x021 = 33` Blocks):** [docs/proofs/02_gtkwave_waveform_proof.png](docs/proofs/02_gtkwave_waveform_proof.png)
 
-* **Yosys ASIC & Artix-7 Synthesis:** [docs/proofs/03_yosys_asic_and_artix7_synthesis.png](https://www.google.com/search?q=docs%2Fproofs%2F03_yosys_asic_and_artix7_synthesis.png)
+* **Yosys ASIC & Artix-7 Synthesis:** [docs/proofs/03_yosys_asic_and_artix7_synthesis.png](docs/proofs/03_yosys_asic_and_artix7_synthesis.png)
 
-* **OpenLane 2 (`Sky130A`) Stage 78/78 Signoff:** [docs/proofs/04_openlane2_stage78_drc_lvs_sta_passed.jpg](https://www.google.com/search?q=docs%2Fproofs%2F04_openlane2_stage78_drc_lvs_sta_passed.jpg)
+* **OpenLane 2 (`Sky130A`) Stage 78/78 Signoff:** [docs/proofs/04_openlane2_stage78_drc_lvs_sta_passed.jpg](docs/proofs/04_openlane2_stage78_drc_lvs_sta_passed.jpg)
 
-* **OpenROAD Full-Die Sky130A Layout:** [docs/proofs/07_openroad_full_die_layout.png](https://www.google.com/search?q=docs%2Fproofs%2F07_openroad_full_die_layout.png)
+* **OpenROAD Full-Die Sky130A Layout:** [docs/proofs/07_openroad_full_die_layout.png](docs/proofs/07_openroad_full_die_layout.png)
 
-* **OpenROAD `1 µm` Standard-Cell Zoom:** [docs/proofs/09_openroad_1um_cell_cts_hold_zoom.png](https://www.google.com/search?q=docs%2Fproofs%2F09_openroad_1um_cell_cts_hold_zoom.png)
+* **OpenROAD `1 µm` Standard-Cell Zoom:** [docs/proofs/09_openroad_1um_cell_cts_hold_zoom.png](docs/proofs/09_openroad_1um_cell_cts_hold_zoom.png)
 
-* **KLayout `0.30.9` Final Sky130A GDSII Mask:** [docs/proofs/05_klayout_sky130a_black_bg.png](https://www.google.com/search?q=docs%2Fproofs%2F05_klayout_sky130a_black_bg.png)
+* **KLayout `0.30.9` Final Sky130A GDSII Mask:** [docs/proofs/05_klayout_sky130a_black_bg.png](docs/proofs/05_klayout_sky130a_black_bg.png)
 
 ## 8. Team Roster (`NEXUS V` — `M2026-165`)
 
